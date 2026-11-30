@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
 
-import { PrivacyContentComponent } from './privacy-content/privacy-content.component';
 import { PrivacyComponent as BaseComponent } from '../../../../../app/info/privacy/privacy.component';
+import { PrivacyContentComponent } from './privacy-content/privacy-content.component';
 
 
 @Component({
-  selector: 'ds-base-privacy',
+  selector: 'ds-themed-privacy',
   // templateUrl: './privacy.component.html',
   templateUrl: '../../../../../app/info/privacy/privacy.component.html',
   styleUrls: ['../../../../../app/info/privacy/privacy.component.scss'],

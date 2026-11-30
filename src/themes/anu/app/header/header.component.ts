@@ -1,8 +1,13 @@
 import { AsyncPipe } from '@angular/common';
-import { Component } from '@angular/core';
+import {
+  Component,
+  OnInit,
+} from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { NgbDropdownModule } from '@ng-bootstrap/ng-bootstrap';
 import { TranslateModule } from '@ngx-translate/core';
+import { Observable } from 'rxjs';
+import { ThemedNavbarComponent } from 'src/app/navbar/themed-navbar.component';
 import { ThemedLangSwitchComponent } from 'src/app/shared/lang-switch/themed-lang-switch.component';
 
 import { ContextHelpToggleComponent } from '../../../../app/header/context-help-toggle/context-help-toggle.component';
@@ -10,8 +15,6 @@ import { HeaderComponent as BaseComponent } from '../../../../app/header/header.
 import { ThemedSearchNavbarComponent } from '../../../../app/search-navbar/themed-search-navbar.component';
 import { ThemedAuthNavMenuComponent } from '../../../../app/shared/auth-nav-menu/themed-auth-nav-menu.component';
 import { ImpersonateNavbarComponent } from '../../../../app/shared/impersonate-navbar/impersonate-navbar.component';
-import { ThemedNavbarComponent } from "src/app/navbar/themed-navbar.component";
-import { Observable } from 'rxjs';
 
 
 @Component({
@@ -28,12 +31,12 @@ import { Observable } from 'rxjs';
     RouterLink,
     ThemedAuthNavMenuComponent,
     ThemedLangSwitchComponent,
+    ThemedNavbarComponent,
     ThemedSearchNavbarComponent,
     TranslateModule,
-    ThemedNavbarComponent,
-],
+  ],
 })
-export class HeaderComponent extends BaseComponent {
+export class HeaderComponent extends BaseComponent implements OnInit {
   public isNavBarCollapsed$: Observable<boolean>;
 
   ngOnInit() {

@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { TranslateModule } from '@ngx-translate/core';
+
 import { PrivacyContentComponent as BaseComponent } from '../../../../../../app/info/privacy/privacy-content/privacy-content.component';
 
 @Component({
