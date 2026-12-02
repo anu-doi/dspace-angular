@@ -87,6 +87,12 @@ $ds-breadcrumb-link-active-color: #040D11 !default;
 // $gray-700: #495057 !default;  // Bootstrap $gray-700
 // $gray-100: #f8f9fa !default;  //           $gray-100
 
+$blue:   #2B4E72 !default;
+$green:  #94BA65 !default;
+$cyan:   #006666 !default;
+$yellow: #ec9433 !default;
+$red:    #CF4444 !default;
+$dark:   darken($blue, 17%) !default;
 // $blue:   #2B4E72 !default;
 // $green:  #94BA65 !default;
 // $cyan:   #006666 !default;
@@ -179,8 +185,11 @@ $info:     $bg-uniinfo-bg;
 $warning:   $bg-uniwarn-bg;
 $danger:    $bg-unierror-bg;
 $light:     $bg-unigrey23;
-$dark:      $bg-uniblue;
 $black:    $bg-uniblack;
+
+
+$warning-bg-subtle: $warning;
+$warning-text-emphasis: #7b4d1b;
 
 $theme-colors: (
     primary: $bg-uniblack,
@@ -191,5 +200,5 @@ $theme-colors: (
     warning: $bg-uniwarn-bg,
     danger: $bg-unierror-bg,
     light: $bg-unigrey23,
-    dark: $bg-uniblue
+    dark: $dark
 )

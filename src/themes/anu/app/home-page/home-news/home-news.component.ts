@@ -1,16 +1,25 @@
 import { AsyncPipe } from '@angular/common';
-import { Component, OnInit } from '@angular/core';
+import {
+  Component,
+  OnInit,
+} from '@angular/core';
+import {
+  ActivatedRoute,
+  RouterLink,
+} from '@angular/router';
+import { CoreState } from '@dspace/core/core-state.model';
+import { LocaleService } from '@dspace/core/locale/locale.service';
+import { NgbModal } from '@ng-bootstrap/ng-bootstrap';
+import {
+  select,
+  Store,
+} from '@ngrx/store';
+import { Observable } from 'rxjs';
+import { isAuthenticated } from 'src/app/core/auth/selectors';
+import { ThemedCreateItemParentSelectorComponent } from 'src/app/shared/dso-selector/modal-wrappers/create-item-parent-selector/themed-create-item-parent-selector.component';
 import { MarkdownViewerComponent } from 'src/app/shared/markdown-viewer/markdown-viewer.component';
 
 import { HomeNewsComponent as BaseComponent } from '../../../../../app/home-page/home-news/home-news.component';
-import { Observable } from 'rxjs';
-import { ActivatedRoute, RouterLink } from '@angular/router';
-import { LocaleService } from '@dspace/core/locale/locale.service';
-import { select, Store } from '@ngrx/store';
-import { CoreState } from '@dspace/core/core-state.model';
-import { isAuthenticated } from 'src/app/core/auth/selectors';
-import { CreateItemParentSelectorComponent } from 'src/app/shared/dso-selector/modal-wrappers/create-item-parent-selector/create-item-parent-selector.component';
-import { NgbModal } from '@ng-bootstrap/ng-bootstrap';
 
 
 @Component({
@@ -22,7 +31,7 @@ import { NgbModal } from '@ng-bootstrap/ng-bootstrap';
   imports: [
     AsyncPipe,
     MarkdownViewerComponent,
-    RouterLink
+    RouterLink,
   ],
 })
 
@@ -39,7 +48,7 @@ export class HomeNewsComponent extends BaseComponent implements OnInit {
     private modalService: NgbModal,
   ) {
     super(route,
-      locale
+      locale,
     );
   }
 
@@ -49,6 +58,6 @@ export class HomeNewsComponent extends BaseComponent implements OnInit {
   }
 
   openScopeModal() {
-    const ref = this.modalService.open(CreateItemParentSelectorComponent);
+    const ref = this.modalService.open(ThemedCreateItemParentSelectorComponent);
   }
 }

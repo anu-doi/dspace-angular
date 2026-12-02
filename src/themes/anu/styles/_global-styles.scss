@@ -21,3 +21,10 @@
     font-size: 1.1rem
   }
 }*/
+
+
+.badge.bg-info {
+  background-color: $bg-uniwhite !important;
+  border: 1px solid $secondary;
+  color: $primary;
+}
